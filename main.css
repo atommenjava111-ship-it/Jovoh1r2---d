@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+    box-sizing: border-box;
+    text-decoration: none;
+} 
+body{
+    font-family: "Oswald", sans-serif;
+}
+header{
+    background-image: url(./index-background-desktop.png);
+   background-repeat: no-repeat;
+   background-position: right;
+   width: 100%;
+}
+
+.canteiner{
+    max-width: 1150px;
+    margin: auto;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.menu{
+    display: flex;
+    gap: 32px;
+}
+.menu li a{
+    color: white;
+    font-size: 18px;
+}
+.header_wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+}
+.header_left{
+    width: 414px;
+}
+.text h2{
+    font-size: 50px;
+}
+.header_left{
+    margin-top: 32px;
+    margin-bottom: 32px;
+}
+.btn{
+    padding: 14px 26px;
+    color: white;
+    text-transform: uppercase;
+    background-color:  #68B738;
+    border: none;
+    margin-top: 32px;
+}
+main{
+    height: 100vh;
+    padding-top: 82px;
+}
+.row{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 30px;
+}
+.p_wrapper{
+    width: 467px;
+    margin-top: 39px;
+}
+.strelka{
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin-top: 23px;
+}
+.strelka2{
+     display: flex;
+    align-items: center;
+    gap: 28px;
+    margin-top: 39px;
+}
+.card{
+    width: 570px;
+    height: 374px;
+    background-color: #F2F2F2;
+    padding-left: 52px;
+    padding-top: 41px;
+    padding-right: 41px;
+}
+.Najm{
+    display: flex;
+    align-items: center;
+    gap: 62px;
+}
+.display{
+  display: grid;
+  width: 201px;
+}
+.withd{
+    margin-top: 20px;
+}
+.rows{
+ padding-top: 50px;
+   display: flex;
+   flex-wrap: wrap;
+  gap: 94px;
+  justify-content: center;
+}
+
+@media (max-width:980px) and (min-width:680px){
+    
+    header{
+        background-image: none;
+    }
+    .menu li a{
+        color: black;
+    }
+    .canteiner{
+        padding: 0 30px;
+    }
+    .header_wrapper {
+        display: flex;
+        flex-direction: column;
+    }
+    .row{
+        display: flex;
+        flex-direction: column;
+    }
+    .card{
+        width: 680px;
+        margin: auto;
+    }
+}
+@media  (max-width:540px) and (min-width:320px){
+    .menu{
+        display: none;
+    }
+    .header_wrapper{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        color: white;
+    }
+    .header_right{
+        margin-top: 32px;
+        flex-direction: column;
+    }
+    .canteiner{
+        max-width: 560px;
+    } 
+        .row{
+        display: flex;
+        flex-direction: column;
+    }
+    .card{
+        width: 320px;
+        margin: auto;
+         padding-left: 20px;
+    padding-top: 20px;
+    padding-right: 20px;
+    }
+    .Najm{
+        gap: 10px;
+    }
+    .p_wrapper{
+        width: 250px;
+    }
+    .texts{
+        font-size: 24px;
+    }
+}
+@media (max-width:540px) and (min-width:320px){
+    .rows{
+        display: block;
+        
+    }
+    .display{
+        margin-top: 20px;
+        margin: auto;
+    }
+}
+
